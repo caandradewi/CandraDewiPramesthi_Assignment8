@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROUTR | Map</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h2>ROUTR</h2>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="map.html">Map</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h1>Map and Workflow</h1>
+            <p>
+                This page presents the project pipeline and a simple OpenStreetMap preview as part of the ROUTR final project.
+            </p>
+        </section>
+
+        <section>
+            <h3>Project Pipeline</h3>
+            <img src="images/pipeline.png" alt="Pipeline">
+            <p>
+                The workflow starts from spatial input data, continues with clustering and routing analysis,
+                and ends with route recommendation output.
+            </p>
+        </section>
+
+        <section>
+            <h3>OpenStreetMap Preview</h3>
+            <iframe
+                src="https://www.openstreetmap.org/export/embed.html"
+                height="420"
+                loading="lazy">
+            </iframe>
+        </section>
+
+        <section>
+            <h3>Project Workflow</h3>
+            <ol>
+                <li>Collect point of interest and route network data</li>
+                <li>Prepare and integrate the spatial input</li>
+                <li>Perform clustering analysis</li>
+                <li>Run routing analysis for connected locations</li>
+                <li>Generate route recommendations</li>
+            </ol>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ROUTR | Final Project by Candra Dewi Pramesthi</p>
+    </footer>
+
+</body>
+</html>
